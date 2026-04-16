@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "gdus-e66b6",
+    "gdus": "gdus-e66b6",
+    "prod": "gdus-e66b6"
+  },
+  "targets": {},
+  "etags": {}
+}
